@@ -11,11 +11,11 @@ Chandler: 06 44333311<br>
 Lorenzo: 06 48163386<br>
 Email: info@rybind.com
 ### Randvoorwaarden:  
-•	Simpel
-•	Professioneel
-•	Dezelfde kleuren gebruiken
-•	Vertaaloptie naar Engels
-•	Navigatiebalk blijft boven aan het scherm
+* Simpel
+* Professioneel
+* Dezelfde kleuren gebruiken
+* Vertaaloptie naar Engels
+* Navigatiebalk blijft boven aan het scherm
 ### Gebruikers van eindproduct:
 Bedrijven die al contact hebben gelegd met Rybind en de website als informatiepunt gebruiken.
 ### Oplevering:
