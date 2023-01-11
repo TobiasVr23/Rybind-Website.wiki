@@ -21,9 +21,14 @@ Bedrijven die al contact hebben gelegd met Rybind en de website als informatiepu
 ### Oplevering:
 26-01-2023
 
-
-
 # Ontwerpen
+## Schetsen
+![unnamed](https://user-images.githubusercontent.com/112855854/211789897-78bac018-5b12-4946-a826-51309d719e88.jpg)
+![unnamed](https://user-images.githubusercontent.com/112855854/211789919-dfedd52b-1745-4784-924b-fcde3d5f0cac.jpg)
+
+## Breakdown schets
+![unnamed](https://user-images.githubusercontent.com/112855854/211789998-f3fedd34-9f46-4ca3-bbff-be5f8449bd5c.jpg)
+
 # Bouwen
 # Integreren
 # Testen
