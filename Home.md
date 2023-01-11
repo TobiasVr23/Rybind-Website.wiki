@@ -19,7 +19,7 @@ Email: info@rybind.com
 ### Gebruikers van eindproduct:
 Bedrijven die al contact hebben gelegd met Rybind en de website als informatiepunt gebruiken.
 ### Oplevering:
-26 januari 2023
+26-01-2023
 
 
 
