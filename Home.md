@@ -35,4 +35,7 @@ Ik heb voor de bouw fase mijn schetsen als voorbeeld gebruikt en in html en css 
 
 # Integreren
 
+
 # Testen
+Ik heb mijn code door de html checker gedaan en ik heb een lighthouse check gedaan om te kijken voor accessibility. Ook heb ik feedback en issues gekregen van mede studenten.
+![Schermopname (41)](https://user-images.githubusercontent.com/112855854/214007651-6cd8968b-56ea-444a-8f21-7a6072e82e3d.png)
