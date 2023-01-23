@@ -30,5 +30,9 @@ Bedrijven die al contact hebben gelegd met Rybind en de website als informatiepu
 ![unnamed](https://user-images.githubusercontent.com/112855854/211789998-f3fedd34-9f46-4ca3-bbff-be5f8449bd5c.jpg)
 
 # Bouwen
+Ik heb voor de bouw fase mijn schetsen als voorbeeld gebruikt en in html en css deze nagemaakt. Ik heb geprobeerd om zoveel mogelijk main, nav, footer etc te gebruiken in plaats van losse divs ervan te maken. Ook heb ik de stukken code gesplitst zodat het duidelijk is welke code bij welk deel hoort.
+![Schermopname (40)](https://user-images.githubusercontent.com/112855854/214006359-47f9bd6c-a4b5-4698-b412-c85dd6b8034f.png)
+
 # Integreren
+
 # Testen
